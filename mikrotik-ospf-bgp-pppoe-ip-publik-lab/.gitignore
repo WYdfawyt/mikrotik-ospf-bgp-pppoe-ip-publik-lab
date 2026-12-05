@@ -1,0 +1,8 @@
+*.backup
+*.rif
+*.export
+supout.rif
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
